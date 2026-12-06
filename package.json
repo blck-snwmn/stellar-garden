@@ -27,7 +27,7 @@
 		"remotion": "4.0.545"
 	},
 	"devDependencies": {
-		"@cloudflare/vite-plugin": "2.0.0-rc.6",
+		"@cloudflare/vite-plugin": "2.0.0-rc.7",
 		"@types/node": "24.19.4",
 		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
@@ -38,6 +38,6 @@
 		"oxlint-tsgolint": "7.0.2008",
 		"typescript": "7.0.2",
 		"vite": "8.4.0",
-		"wrangler": "4.169.0"
+		"wrangler": "4.169.1"
 	}
 }
