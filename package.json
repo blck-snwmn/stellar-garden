@@ -21,10 +21,10 @@
 		"render": "remotion render remotion/index.ts StarField out/video.mp4"
 	},
 	"dependencies": {
-		"@remotion/cli": "4.0.550",
+		"@remotion/cli": "4.0.551",
 		"react": "19.3.1",
 		"react-dom": "19.3.1",
-		"remotion": "4.0.550"
+		"remotion": "4.0.551"
 	},
 	"devDependencies": {
 		"@cloudflare/vite-plugin": "2.2.0",
