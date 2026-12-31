@@ -8,7 +8,7 @@ allowBuilds:
   workerd: true
 
 overrides:
-  vite: '8.4.5'
+  vite: '8.4.6'
 
 # Supply-chain hardening (see https://pnpm.io/supply-chain-security).
 #
